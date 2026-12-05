@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Circ Labs</title><desc id="desc">Technology meets creativity</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1916"/><stop offset="1" stop-color="#102D24"/></linearGradient><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8EF5B9"/><stop offset="1" stop-color="#24C77A"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#69B98C" stroke-opacity=".075"/></pattern></defs>
+<rect width="1200" height="320" rx="25" fill="url(#bg)"/><rect width="1200" height="320" rx="25" fill="url(#grid)"/>
+<g fill="none" stroke="#58D995" opacity=".16"><circle cx="1060" cy="160" r="190"/><circle cx="1060" cy="160" r="146"/><circle cx="1060" cy="160" r="102"/><circle cx="1060" cy="160" r="58"/></g><path d="M870 160H1060V14 M1060 160L1196 271" stroke="#79E7A8" stroke-opacity=".18" fill="none"/><circle cx="1060" cy="160" r="7" fill="#69E5A0"/><circle cx="1060" cy="58" r="4" fill="#69E5A0"/>
+<rect x="64" y="64" width="192" height="192" rx="48" fill="#15382B" stroke="#2A6047"/>
+<path d="M209 108a69 69 0 1 0 0 104" stroke="url(#accent)" stroke-width="18" stroke-linecap="round" fill="none"/><circle cx="215" cy="112" r="9" fill="#B0FFCF"/><circle cx="215" cy="208" r="9" fill="#36D687"/>
+<text x="300" y="110" fill="#7AE9A9" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">INDEPENDENT TECHNOLOGY STUDIO</text>
+<text x="297" y="188" fill="#F2F9F4" font-family="Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-3">Circ Labs</text>
+<text x="300" y="233" fill="#B0C9BB" font-family="Arial, sans-serif" font-size="27" letter-spacing=".3">Technology meets creativity.</text>
+<path d="M300 268h72" stroke="#5CE498" stroke-width="4" stroke-linecap="round"/><text x="389" y="273" fill="#83A795" font-family="Arial, sans-serif" font-size="14" letter-spacing="1.7">MEDIA · AI · SOFTWARE</text>
+</svg>
