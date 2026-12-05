@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/circ-labs/.github/main/profile/circ-labs-banner-original.svg" alt="Circ Labs — Technology meets creativity" width="100%">
+  <img src="https://raw.githubusercontent.com/circ-labs/.github/main/profile/circ-labs-software-banner.svg" alt="Circ Labs — Technology meets creativity" width="100%">
 </p>
 
 <p align="center">
