@@ -6,11 +6,20 @@
   <a href="#english">English</a> · <a href="#русский">Русский</a>
 </p>
 
-## [Circle Launcher](https://github.com/circ-labs/circle-launcher)
+<h2 align="center"><a href="https://github.com/circ-labs/circle-launcher">Circle Launcher</a></h2>
 
-Публичный каталог приложений Circ Labs · Browse and install Circ Labs apps.
+<p align="center">
+  Публичный каталог приложений Circ Labs &nbsp;·&nbsp; Browse and install Circ Labs apps
+</p>
 
-**[Скачать для Mac · Apple Silicon](https://github.com/circ-labs/circle-launcher/releases/download/v0.2.0/Circle-Launcher-0.2.0-macos-arm64.dmg)** &nbsp;·&nbsp; **[Скачать для Windows · x64](https://github.com/circ-labs/circle-launcher/releases/download/v0.2.0/Circle-Launcher-0.2.0-windows-x64-setup.exe)**
+<p align="center">
+  <a href="https://github.com/circ-labs/circle-launcher/releases/download/v0.2.0/Circle-Launcher-0.2.0-macos-arm64.dmg"><img alt="Скачать для Mac · Apple Silicon" src="https://img.shields.io/badge/Скачать_для_Mac-Apple_Silicon-157347?style=for-the-badge"></a>
+  <a href="https://github.com/circ-labs/circle-launcher/releases/download/v0.2.0/Circle-Launcher-0.2.0-windows-x64-setup.exe"><img alt="Скачать для Windows · x64" src="https://img.shields.io/badge/Скачать_для_Windows-x64-28483B?style=for-the-badge"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/circ-labs/circle-launcher"><img src="https://raw.githubusercontent.com/circ-labs/circle-launcher/c8f832852485612a518475442e4d54e3cd11b2d0/assets/launcher-0.2.0-vitrina.png" alt="Circle Launcher. Обложка «Витрина» со скриншотом публичного каталога" width="760"></a>
+</p>
 
 ---
 
