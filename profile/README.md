@@ -6,6 +6,14 @@
   <a href="#english">English</a> · <a href="#русский">Русский</a>
 </p>
 
+## [Circle Launcher](https://github.com/circ-labs/circle-launcher)
+
+Публичный каталог приложений Circ Labs · Browse and install Circ Labs apps.
+
+**[Скачать для Mac · Apple Silicon](https://github.com/circ-labs/circle-launcher/releases/download/v0.2.0/Circle-Launcher-0.2.0-macos-arm64.dmg)** &nbsp;·&nbsp; **[Скачать для Windows · x64](https://github.com/circ-labs/circle-launcher/releases/download/v0.2.0/Circle-Launcher-0.2.0-windows-x64-setup.exe)**
+
+---
+
 ## English
 
 **Technology meets creativity.**
