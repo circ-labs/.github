@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/circ-labs/circle-launcher/releases/download/v0.2.0/Circle-Launcher-0.2.0-macos-arm64.dmg"><img alt="Скачать для Mac · Apple Silicon" src="https://img.shields.io/badge/Скачать_для_Mac-Apple_Silicon-157347?style=for-the-badge"></a>
-  <a href="https://github.com/circ-labs/circle-launcher/releases/download/v0.2.0/Circle-Launcher-0.2.0-windows-x64-setup.exe"><img alt="Скачать для Windows · x64" src="https://img.shields.io/badge/Скачать_для_Windows-x64-28483B?style=for-the-badge"></a>
+  <a href="https://github.com/circ-labs/circle-launcher/releases/download/v0.2.1/Circle-Launcher-0.2.1-macos-arm64.dmg"><img alt="Скачать для Mac · Apple Silicon" src="https://img.shields.io/badge/Скачать_для_Mac-Apple_Silicon-157347?style=for-the-badge"></a>
+  <a href="https://github.com/circ-labs/circle-launcher/releases/download/v0.2.1/Circle-Launcher-0.2.1-windows-x64-setup.exe"><img alt="Скачать для Windows · x64" src="https://img.shields.io/badge/Скачать_для_Windows-x64-28483B?style=for-the-badge"></a>
 </p>
 
 <p align="center">
